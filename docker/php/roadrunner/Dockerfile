@@ -25,7 +25,7 @@ ENV APP_VERSION=${APP_VERSION} PHP_VERSION=${PHP_VERSION}
 RUN set -ex \
     && apk update \
     && apk upgrade \
-    && apk add --no-cache argon2-libs curl freetype gmp gnu-libiconv-libs icu-data-full icu-libs libavif libjpeg libjpeg-turbo libpng libpq libwebp libxml2 libxpm lz4-libs oniguruma readline sqlite-libs zstd-libs \
+    && apk add --no-cache argon2-libs curl freetype gmp gnu-libiconv-libs icu-data-full icu-libs libavif libjpeg libjpeg-turbo liblzf libpng libpq libwebp libxml2 libxpm lz4-libs oniguruma readline sqlite-libs zstd-libs \
     && rm -rf /var/cache/* /var/log/* \
     && mkdir -p /usr/local/etc/php
 
