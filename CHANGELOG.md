@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## 1.32.2 - 2026-12-18
+* Improvement: Update roadrunner to 3.5.0
+* Improvement: Update composer packages
+
 ## 1.32.1 - 2026-11-19
 * Improvement: Update composer packages
 * Improvement: Rebuild docker images to patch recent CVEs
